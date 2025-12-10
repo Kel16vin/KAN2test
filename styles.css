@@ -1,0 +1,112 @@
+/* COLOR SYSTEM */
+:root {
+    --primary: #0A3D62;
+    --primary-dark: #062C49;
+    --accent: #FFC107;
+    --text: #333;
+    --light: #f7f7f7;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--light);
+    color: var(--text);
+}
+
+/* NAVBAR */
+.navbar {
+    background: var(--primary);
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(10,61,98,0.7), rgba(10,61,98,0.7)),
+        url('images/hero-placeholder.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 140px 50px;
+    text-align: center;
+    color: white;
+}
+
+.btn-primary {
+    padding: 14px 30px;
+    background: var(--accent);
+    color: #000;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+.section {
+    padding: 70px 50px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section h2 {
+    color: var(--primary);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.grid.small .card {
+    text-align: center;
+}
+
+/* CARDS */
+.card {
+    padding: 25px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* ANIMATIONS */
+.fade-in {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: all 0.8s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* FOOTER */
+footer {
+    background: var(--primary-dark);
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+    margin-top: 50px;
+}
